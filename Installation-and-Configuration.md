@@ -14,3 +14,13 @@ PIP is used to install Django.  PIP is part of Python 3.4 onward installation.
 You check PIP at your machine by using following command 
 
 `pip --version`
+
+# Install Django
+
+PIP is used to install Django. Execute following command from command prompt to install Django:
+
+`pip install Django`
+
+After installation you can confirm installation using following command 
+
+`django-admin --version`
