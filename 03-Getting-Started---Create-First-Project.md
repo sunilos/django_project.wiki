@@ -14,3 +14,22 @@ You can create a project from command prompt using following command:
 
 `django-admin startproject DjangoProject` 
 
+This above command will create a new directory names
+
+`\DjangoProject`
+
+`\DjangoProject\DjangoProject`
+
+And create manage.py file 
+
+`\DjangoProject\manage.py `
+
+This file used to start your project and server.
+
+## Start project
+
+Go to  \DjangoProject and run following command:
+
+`python  manage.py runserver`
+
+
