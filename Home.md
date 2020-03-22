@@ -1,1 +1,3 @@
-Welcome to the SOS_django_projects wiki!
+Welcome to the Django project and tutorial.
+
+ 
