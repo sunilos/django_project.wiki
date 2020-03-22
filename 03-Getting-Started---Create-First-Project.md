@@ -8,7 +8,7 @@ For one web application one project is created.   A submodule of the project is 
 Django definition of “app” is a submodule, you should not confusion and correlate “app” with a separate application.
 One web application has many submodules likewise one project has many apps.
 
-## Create a project 
+## Create project 
 
 You can create a project from command prompt using following command:
 
