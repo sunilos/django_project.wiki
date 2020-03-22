@@ -32,4 +32,7 @@ Go to  \DjangoProject and run following command:
 
 `python  manage.py runserver`
 
+Django server will be started at port number 8000. You can access your newly created application from browser using following url:
+
+`http://localhost:8000`
 
